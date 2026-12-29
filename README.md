@@ -34,4 +34,4 @@ AWS Certified Developer · Python Development · Java 17/21 Development · Scrum
 
 ## Let’s talk
 
-I speak French and English. Connect with me on [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE).
+I speak French and English. Connect with me on [LinkedIn](https://www.linkedin.com/in/aurelle-makam/).
